@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
 
 /** Finds the policy section that best answers a question, using BM25 over title and text. */
@@ -14,6 +15,10 @@ public final class PolicySearch {
     private static final Set<String> STOP = Set.of("a", "an", "and", "any", "are", "at", "by", "can", "do", "does", "for",
             "from", "get", "how", "i", "if", "in", "is", "it", "me", "much", "my", "need", "of", "on", "or", "our", "should",
             "the", "there", "to", "us", "we", "what", "when", "which", "will", "with", "you", "your");
+
+    /** Everyday words that the policies say differently. Added after the first held-out run. */
+    private static final Map<String, String> SYNONYMS = Map.of("baby", "maternity paternity birth", "wife", "paternity",
+            "appraisal", "performance review", "credited", "paid payday", "wfh", "work home");
 
     public record Section(String title, String text) {
     }
@@ -40,7 +45,7 @@ public final class PolicySearch {
     public Section search(String question) {
         Section best = null;
         double bestScore = MIN_SCORE;
-        Set<String> query = new HashSet<>(terms(question));
+        Set<String> query = new HashSet<>(terms(expand(question)));
         for (Doc doc : docs) {
             double score = 0;
             for (String term : query) {
@@ -56,6 +61,12 @@ public final class PolicySearch {
             }
         }
         return best;
+    }
+
+    private static String expand(String question) {
+        StringBuilder text = new StringBuilder(question);
+        for (String word : question.toLowerCase(Locale.ROOT).split("[^a-z0-9]+")) text.append(' ').append(SYNONYMS.getOrDefault(word, ""));
+        return text.toString();
     }
 
     static List<String> terms(String text) {

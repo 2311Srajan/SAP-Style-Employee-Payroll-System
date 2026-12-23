@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+package srajan.hr.v1;
+
+option java_multiple_files = true;
+option java_package = "com.srajan.hr.grpc.v1";
+
+// Read-only access to the people graph for other services. It never returns pay or leave.
+service PeopleGraphService {
+  // Managers from the direct one to the top.
+  rpc GetReportingLine(EmployeeRequest) returns (PeopleReply);
+  // Everyone below a person, one message per person, nearest levels first.
+  rpc StreamTeam(EmployeeRequest) returns (stream Person);
+  // People who match every filter that is set.
+  rpc FindPeople(FindPeopleRequest) returns (PeopleReply);
+}
+
+message EmployeeRequest {
+  string employee_id = 1;
+}
+
+message FindPeopleRequest {
+  string department = 1;
+  string city = 2;
+  repeated string skills = 3;
+}
+
+message Person {
+  string id = 1;
+  string name = 2;
+  string title = 3;
+  string department = 4;
+  string city = 5;
+  repeated string skills = 6;
+}
+
+message PeopleReply {
+  repeated Person people = 1;
+}

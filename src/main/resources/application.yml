@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: hr-payroll-agent
+  datasource:
+    # H2 in memory by default, so the project runs without a database. docker-compose.yml sets MySQL.
+    url: ${DB_URL:jdbc:h2:mem:hr;DB_CLOSE_DELAY=-1}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+hr:
+  # Sample logins only: the user name is an employee ID and everyone shares this password.
+  demo-password: ${HR_DEMO_PASSWORD:demo}
+  gemini:
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-3.5-flash-lite}
+  grpc:
+    port: ${HR_GRPC_PORT:9090}
+    # The gRPC server starts only when a token is set.
+    token: ${HR_GRPC_TOKEN:}
