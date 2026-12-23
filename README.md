@@ -64,9 +64,7 @@ cd web && npm ci && npm test && npm run build
 
 GitHub Actions runs the Java tests on H2 and on MySQL. The live demo is a React app that runs a JavaScript copy of the rule-based agent, and a test checks that its 60 answers match the Java ones word for word.
 
-## My role
+## Author
 
-I used Claude Code to build faster. I decided what to build.
-
-- **Mine:** the choice to build an HR agent in Java with a gRPC service, to go deeper in these tools.
-- **Built with Claude Code:** the application code, the sample data and the tests.
+**Srajan Mishra**
+[GitHub](https://github.com/2311Srajan) · [LinkedIn](https://linkedin.com/in/srajanmishra23) · [Portfolio](https://2311srajan.github.io/) · 09srajanmishra@gmail.com
