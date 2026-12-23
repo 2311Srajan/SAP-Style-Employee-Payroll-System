@@ -2,7 +2,7 @@
 
 An HR system in Java and Spring Boot with an assistant that answers questions about pay, leave, people and policy, in English or Hinglish. The answer depends on who is asking: an employee sees their own pay, a manager sees the team's leave, and the People team sees both.
 
-**Live demo:** https://2311srajan.github.io/SAP-Style-Employee-Payroll-System/
+**Live demo:** https://2311srajan.github.io/hr-payroll-agent/
 
 **Stack:** Java 17, Spring Boot 3, Spring Security, MySQL, gRPC, React, Gemini (optional), Docker, GitHub Actions.
 
