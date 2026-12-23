@@ -73,6 +73,18 @@ class CoreTest {
         assertThat(Evaluation.run(Path.of("eval/heldout.tsv")).stream().filter(Evaluation.Outcome::correct).count()).isGreaterThanOrEqualTo(28);
     }
 
+    /** The browser demo is checked against this file too, so the two versions can't drift apart. */
+    @Test
+    void answersMatchTheSavedFile() throws Exception {
+        StringBuilder now = new StringBuilder("viewer\tquestion\tanswer\n");
+        for (String set : List.of("dev", "heldout")) {
+            for (Evaluation.Outcome o : Evaluation.run(Path.of("eval/" + set + ".tsv"))) {
+                now.append(o.viewer()).append('\t').append(o.question()).append('\t').append(o.answer()).append('\n');
+            }
+        }
+        assertThat(now.toString()).isEqualTo(Files.readString(Path.of("eval/answers.tsv")));
+    }
+
     @Test
     void modelCanCallToolsButNotWidenAccess() throws Exception {
         List<String> sent = new ArrayList<>();

@@ -24,3 +24,11 @@ jobs:
           echo "DB_USER=hr" >> "$GITHUB_ENV"
           echo "DB_PASSWORD=hr-local-only" >> "$GITHUB_ENV"
       - run: mvn -B -ntp verify
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm ci && npm test && npm run build
+        working-directory: web
