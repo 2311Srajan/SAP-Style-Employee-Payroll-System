@@ -1,0 +1,5 @@
+MISS My wife is having a baby, how much time off do I get?
+     Report harassment to the internal committee at any time. Complaints are confidential and retaliation is not allowed.
+MISS What is my net pay and on which date is salary credited?
+     Ishita Sen's net pay is ₹56,000 a month: basic ₹34,000 + HRA ₹13,600 + special allowance ₹10,200 = gross ₹57,800, minus PF ₹1,800. Probation lasts 6 months from the joining date. A review meeting decides confirmation.
+eval/heldout.tsv: 28/30 fully correct, 30/30 routed to the right agents
