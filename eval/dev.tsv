@@ -1,0 +1,31 @@
+viewer	question	agents	mustContain	mustNotContain
+E010	What is my net salary?	payroll	₹52,600	
+E010	Show my payslip	payroll	Karan Malhotra|₹1,800	
+E010	What will I get if I take 2 days of loss of pay?	payroll	2 days	
+E010	What is Priya Nair's salary?	payroll	can't	1,42
+E003	What is Priya Nair's salary?	payroll	Priya Nair	can't
+E003	Total payroll for Support	payroll	Support|3	
+E005	Total payroll for Engineering	payroll	can't	
+E010	How many casual leaves do I have left?	leave	8	
+E009	my leave balance	leave	2|10|7	
+E005	How many leaves does Sana Qureshi have?	leave	Sana Qureshi|2	can't
+E010	How many leaves does Sana Qureshi have?	leave	can't	
+E010	Apply 2 days of casual leave	leave	draft|2	
+E012	I want to take 3 days casual leave	leave	1	
+E010	Who is my manager?	people	Fatima Sheikh	
+E010	Show my reporting line	people	Fatima Sheikh|Arjun Mehta|Kavita Rao	
+E005	Who reports to me?	people	Priya Nair|Aditya Verma|Sana Qureshi|Karan Malhotra	
+E010	Who knows Kubernetes?	people	Manoj Pillai	
+E010	Find people with React in Bengaluru	people	Meera Joshi|Dev Patel|Ishita Sen	Priya
+E010	How many people are in Sales?	people	5	
+E010	Who is Rahul?	people	Rahul Gupta|Rahul Khanna	
+E010	What is the notice period?	policy	60 days	
+E010	Can I work from home?	policy	2 days a week	
+E010	When do we get paid?	policy	last working day	
+E010	How much is the referral bonus?	policy	25000	
+E010	Do I need a doctor's note for sick leave?	policy	more than 2 days	
+E010	How many casual leaves do I have and does casual leave carry forward?	leave|policy	8|does not carry forward	
+E010	Who is my manager and how many casual leaves do I have?	leave|people	Fatima Sheikh|8	
+E010	meri salary kitni hai?	payroll	₹52,600	
+E010	meri kitni chhutti bachi hai?	leave	8|10|3	
+E010	mera manager kaun hai?	people	Fatima Sheikh	

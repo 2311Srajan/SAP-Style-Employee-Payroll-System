@@ -1,0 +1,25 @@
+id,name,department,title,city,managerId,basic,joined,skills,casual,sick,earned
+E001,Kavita Rao,Leadership,Chief Executive,Hyderabad,,250000,2016-04-01,Strategy;Finance,8,10,24
+E002,Arjun Mehta,Engineering,VP Engineering,Hyderabad,E001,180000,2017-06-12,Java;System Design;Hiring,6,9,20
+E003,Neha Kulkarni,People,HR Head,Hyderabad,E001,140000,2018-02-05,HR Policy;Payroll;Hiring,7,10,18
+E004,Rohit Bansal,Sales,Sales Head,Mumbai,E001,150000,2018-09-17,Negotiation;CRM,5,8,15
+E005,Fatima Sheikh,Engineering,Engineering Manager,Hyderabad,E002,120000,2019-01-21,Java;Spring Boot;Mentoring,4,7,16
+E006,Vikram Iyer,Engineering,Engineering Manager,Bengaluru,E002,125000,2019-07-08,React;Node.js;Mentoring,8,10,12
+E007,Priya Nair,Engineering,Senior Software Engineer,Hyderabad,E005,85000,2020-03-16,Java;Spring Boot;MySQL,3,9,14
+E008,Aditya Verma,Engineering,Software Engineer,Hyderabad,E005,55000,2022-07-04,Java;gRPC;Docker,5,6,9
+E009,Sana Qureshi,Engineering,Software Engineer,Hyderabad,E005,52000,2023-01-09,Python;Machine Learning;SQL,2,10,7
+E010,Karan Malhotra,Engineering,Associate Engineer,Hyderabad,E005,32000,2025-07-14,Java;SQL,8,10,3
+E011,Meera Joshi,Engineering,Senior Software Engineer,Bengaluru,E006,88000,2020-08-24,React;TypeScript;Accessibility,6,8,11
+E012,Dev Patel,Engineering,Software Engineer,Bengaluru,E006,56000,2022-02-14,React;Node.js;GraphQL,1,5,8
+E013,Ishita Sen,Engineering,Associate Engineer,Bengaluru,E006,34000,2025-08-04,React;Testing,7,10,2
+E014,Manoj Pillai,Engineering,DevOps Engineer,Bengaluru,E006,72000,2021-05-10,Docker;Kubernetes;AWS,4,9,10
+E015,Anjali Deshmukh,People,HR Business Partner,Mumbai,E003,60000,2021-11-01,Hiring;HR Policy,6,10,9
+E016,Suresh Yadav,People,Payroll Specialist,Hyderabad,E003,48000,2022-04-18,Payroll;Excel,8,7,8
+E017,Nikita Arora,People,Recruiter,Hyderabad,E015,38000,2024-03-11,Hiring;Sourcing,5,9,5
+E018,Harsh Vardhan,Sales,Regional Sales Manager,Mumbai,E004,82000,2020-10-05,CRM;Negotiation,3,6,13
+E019,Pooja Chawla,Sales,Account Executive,Mumbai,E018,45000,2023-06-19,CRM;Presentation,8,8,6
+E020,Rahul Gupta,Sales,Account Executive,Delhi,E018,44000,2023-09-25,CRM;Excel,6,10,4
+E021,Tanvi Shah,Sales,Sales Associate,Mumbai,E018,18000,2025-06-02,Presentation;Excel,8,10,3
+E022,Omkar Patil,Support,Support Lead,Pune,E004,58000,2021-02-15,Troubleshooting;SQL,5,7,10
+E023,Leela Menon,Support,Support Engineer,Pune,E022,30000,2024-08-12,Troubleshooting;Linux,7,9,4
+E024,Rahul Khanna,Support,Support Associate,Pune,E022,17000,2025-09-01,Troubleshooting,8,10,1
